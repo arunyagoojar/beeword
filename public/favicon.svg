@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#F5CF47"/>
-  <image href="/beeword.svg" x="52" y="52" width="408" height="408"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" fill="#F5CF47" rx="112"/><image width="408" height="408" x="52" y="52" href="/beeword.svg"/></svg>
